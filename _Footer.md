@@ -1,0 +1,1 @@
+Developed using software and hardware created by MIT OpenAgri https://github.com/OpenAgInitiative
