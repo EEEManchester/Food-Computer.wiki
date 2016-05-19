@@ -1,1 +1,1 @@
-# Hardware
+# Mechanical hardware used in the Food Computer
