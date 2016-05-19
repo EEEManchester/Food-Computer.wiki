@@ -3,11 +3,13 @@
 This projects aim is to create an urban "CityFarm" out of small, controlled environment plant growing systems known as "Food Computers"
 
 ## [Food Computer](http://openag.media.mit.edu/hardware/)
-A [Food Computer](http://openag.media.mit.edu/hardware/)
+Personal Food Computer – this tabletop-sized unit will draw makers, hobbyists, and schools that are interested in learning and teaching about food production. These small-scale environments are great for experimentation and for learning about biology, botany, environment, programming, engineering, and more.
 
 ## Food Server
+The size of a standard shipping container, these mid-sized units will appeal to interdisciplinary researchers and small-scale cafeterias, restaurants, and boutique operators. They will allow small scale producers to grown on-site and offer some of the freshest food options possible.
 
 ## Food Data Centre
+While still in the development phase, we hope to expand our technology to control the environments within warehouse sized units capable of industrial production. These units will likely be subdivided in order to grow many different types of crops, all under their ideal growing conditions.
 
 
 
