@@ -1,1 +1,1 @@
-Developed by EEE Manchester using software and hardware created by MIT OpenAgri https://github.com/OpenAgInitiative
+Developed by EEE Manchester using MIT OpenAgri software and hardware https://github.com/OpenAgInitiative
